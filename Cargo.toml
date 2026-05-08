@@ -1,0 +1,14 @@
+[package]
+name = "gpu-path-tracer"
+version = "0.1.0"
+edition = "2021"
+description = "GPU-accelerated physically-based path tracer using wgpu and WGSL compute shaders"
+
+[dependencies]
+wgpu = "23"
+winit = "0.30"
+glam = { version = "0.29", features = ["bytemuck"] }
+bytemuck = { version = "1", features = ["derive"] }
+env_logger = "0.11"
+log = "0.4"
+pollster = "0.4"
